@@ -39,6 +39,8 @@ We added Firebase for authentication ,navigation bar for the flow of the app and
 Sprint -5
 ---
 We added new VC for createDuiz and added perform Segues and started working on leaderboards and added gradient view for the new VC 
+
 ---
 Sprint -6
+---
 We added model file and VC controllers along with constraints, Collection view and connection.
